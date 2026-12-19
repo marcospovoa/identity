@@ -1,0 +1,29 @@
+OpenPGP key transition statement
+Marcos Thomassen Povoa, 19 December 2026
+
+From 19 December 2026 I use a new OpenPGP key.
+
+Old key (2026):
+  48C5 C81F 7A0C A9FC 3707  8821 0067 D2C3 9AB7 D5BC
+  Marcos Thomassen Povoa (2026-key) <marcos@stormberry.as>
+  It expires on 2 January 2027. It is not revoked, and signatures
+  made with it before that date stay valid.
+
+New key (2027):
+  FF8F 1905 79A1 3D0B E51C  DA8D 7B6D 9B81 C4B6 A191
+  Marcos Thomassen Povoa (2027-key) <marcos@stormberry.as>
+  Marcos Thomassen Povoa (2027-key) <hello@marcospovoa.com>
+  RSA-4096. From 19 December 2026 I sign with this key only.
+  Please encrypt to this key from now on.
+
+This statement is signed with both keys, and each key certifies
+the other. The new key is valid for four months at a time and I
+extend it every quarter. I replace my key every year.
+
+Where to get the key:
+  https://github.com/StormberryAS/identity
+  https://github.com/marcospovoa/identity
+  https://keys.openpgp.org/search?q=marcos%40stormberry.as
+  https://stormberry.as/marcos.asc
+
+Pax Domini sit semper vobiscum!

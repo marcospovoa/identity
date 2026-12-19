@@ -1,0 +1,111 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Stormberry identity manifest
+Marcos Thomassen Povoa <marcos@stormberry.as>
+Generated 2026-12-19
+
+PURPOSE
+
+  This file lists every public key published in this repository, with its
+  fingerprint and the SHA-256 of the file exactly as committed. It is
+  clearsigned by the current key.
+
+  The point is to give a verifier ONE signature to check instead of N loose
+  files. If this signature verifies against the fingerprint below, then the
+  holder of that key vouches for this exact set of files and hashes. A key
+  substituted by someone who compromised the hosting account will not
+  produce a valid signature here.
+
+
+CURRENT KEY
+
+  file          marcos.asc
+  fingerprint   FF8F 1905 79A1 3D0B E51C  DA8D 7B6D 9B81 C4B6 A191
+  uid           Marcos Thomassen Povoa (2027-key) <marcos@stormberry.as>
+  uid           Marcos Thomassen Povoa (2027-key) <hello@marcospovoa.com>
+  algorithm     RSA 4096 (main key and three subkeys)
+  created       2026-12-19
+  expires       2027-04-19 (extended every quarter)
+  sha256        72c635a88dad0dc4ca3554e53b31624aa3d8e825e23ef0495059805514cc64d3
+
+
+YEARLY KEYS
+
+  file          marcos2027.asc
+  fingerprint   FF8F 1905 79A1 3D0B E51C  DA8D 7B6D 9B81 C4B6 A191
+  sha256        72c635a88dad0dc4ca3554e53b31624aa3d8e825e23ef0495059805514cc64d3
+
+  file          marcos2026.asc
+  fingerprint   48C5 C81F 7A0C A9FC 3707  8821 0067 D2C3 9AB7 D5BC
+  sha256        984ee9c6a2dea95a25a650647726d3172bec37524b957585768e80c14ebc037c
+  status        replaced on 2026-12-19, expires 2027-01-02, not revoked
+
+  marcos.asc and marcos2027.asc are byte-identical during 2027.
+
+
+TRANSITION 2026 TO 2027
+
+  transition-2027.txt is signed by both keys:
+
+    transition-2027.txt.2026.asc   signature by the 2026 key
+    transition-2027.txt.2027.asc   signature by the 2027 key
+
+  Each key also certifies the other.
+
+
+ROTATION POLICY
+
+  A new key is made every year. The key in use is valid for four months
+  at a time and is extended every quarter; the fingerprint never changes
+  when it is extended.
+
+    marcos.asc        always the key in use now
+    marcosYYYY.asc    the key of that year; it changes only when its
+                      expiry date is extended, and stays here for ever
+
+
+VERIFYING
+
+  Fetch and inspect the current key:
+
+    curl -fsSL https://stormberry.as/marcos.asc | gpg --show-keys
+
+  or from the source-of-truth repository:
+
+    curl -fsSL https://raw.githubusercontent.com/StormberryAS/identity/main/marcos.asc | gpg --import
+
+  Then confirm the fingerprint matches the CURRENT KEY block above, and
+  verify this manifest:
+
+    gpg --verify MANIFEST.txt
+
+  Both must succeed. A matching fingerprint with a failing manifest
+  signature, or the reverse, should be treated as a compromise until
+  explained.
+
+
+MIRRORS
+
+  Source of truth   github.com/StormberryAS/identity
+  Personal mirror   github.com/marcospovoa/identity
+  Apex mirror       stormberry.as/marcos.asc
+
+  All must serve the same key. If they disagree, trust none of them and
+  contact Marcos out of band.
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE/K+gWaIb59/kI8/kdI9kD+CcD7sFAmsmdGwACgkQdI9kD+Cc
+D7sLqxAAhFErkwSkEU16W3N2xsCp10t6tpZ8c13WU6aQaP3dCV4hthfkIdfrhxKT
+4ydN7cg/VHNE3T5ekxd2sbo0//9hq+y8wtyMsc7Z+nK/ov/sXCZNZAAxUgFrwKJ6
+jq1oer664m+1y1jZkRP4p8UQKcgmGEc0hJQgRrpFzxIKHlsv9auIOa1fDSwQ6jU2
+dDgkgHNy2wtzgYiQQopekJ40V5TWihB1AfwGxlBB9yIcMSlgXHLpIkXuf529eCQi
++1gf4Qr1/LLTP6nCrtXVlkFeFxUyWQXQ2NteuwClPPt/MV8lEnnP3CxVEtSiP2xl
+3KKgKytIpuovKkmnn2liqB+v0oqbCBPdnCCGO+/okamfPVVuy30JdsXIOmQUV25a
+emhxqFArUt3Eu7jIHiyZtEVu02jBrc00WdFhOoSAXmy0U4q6k24Ge6K+tWJGESNG
+I2fQ8bNAbbQxERlwXGhMrXpbSR0/cC/eiUhCzSl+TbDl4sPopSiOFQlUn/uEI+Ha
+S08tpHOMt9zzErOFHroYxYVx2KG0sjPBqk0mhjBSBMQx0bDW2+TCB+u+los1TakY
+0LTXgF6NHMTKNfBaI8y67IjNp5BESJLUNnvmG0kNLErKxURQ8oyTCHI5rwaF9CjC
+ylz0toxWomePpmOd3x/HUDiL6QSEv+pGSclx4MzfzYoPVhIgEwM=
+=S211
+-----END PGP SIGNATURE-----
