@@ -56,11 +56,12 @@ gpg --verify MANIFEST.txt
 
 ## Other copies
 
-The same keys are published in three more places. If one copy differs from the others, do not trust it, and tell me.
+The same keys are published in four more places. If one copy differs from the others, do not trust it, and tell me.
 
 - [StormberryAS/identity](https://github.com/StormberryAS/identity), the source of truth.
 - [keys.openpgp.org](https://keys.openpgp.org/search?q=marcos%40stormberry.as).
 - [stormberry.as/marcos.asc](https://stormberry.as/marcos.asc).
+- [marcospovoa.com/marcos.asc](https://marcospovoa.com/marcos.asc).
 
 ## Contact
 
